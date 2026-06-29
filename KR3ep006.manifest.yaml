@@ -1,0 +1,1288 @@
+canonical_identifier: bkk:krp/KR3ep006/v1
+canonical_location: https://kanripo.org/bkk/KR3ep006/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 張聿青醫案
+  identifiers:
+    krp: KR3ep006
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep006.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep006_000.yaml, hash: 'sha256:1c215f26142a35c5fa069c100735a077c7b1613cad5e934096fdb18eeba79e37'}
+  - {seq: 1, filename: KR3ep006_001.yaml, hash: 'sha256:8f176263c4ed179948c40be7a3be402b97c10e4a5bffaa78054a461f3f3644e9'}
+  - {seq: 2, filename: KR3ep006_002.yaml, hash: 'sha256:8136462b25e2d75aa77d2afc84f0bc2702723eee911a16714c61ce4af069242b'}
+  - {seq: 3, filename: KR3ep006_003.yaml, hash: 'sha256:825e00525b968e531d1c8b5f4b49ef9d413dc63b9cb58d54b1615eeaee6bb84a'}
+  - {seq: 4, filename: KR3ep006_004.yaml, hash: 'sha256:c22ad72a739f3280c8a4c1f6374c67e1ddf47c8961fc7063fc257b12796dd65a'}
+  - {seq: 5, filename: KR3ep006_005.yaml, hash: 'sha256:1077acdf64c1a9e01c59890816aae488c20330e713cdf40aa5000e65120bfa0b'}
+  - {seq: 6, filename: KR3ep006_006.yaml, hash: 'sha256:24e0a0aebfbd817d042a882bc53bebda0f06825e1789ff22049554b8c51e2307'}
+  - {seq: 7, filename: KR3ep006_007.yaml, hash: 'sha256:2e9ffadc7f50d56ac731fd07015f0658e294618ea0b71ec458c5695fb6ae4dc9'}
+  - {seq: 8, filename: KR3ep006_008.yaml, hash: 'sha256:d570dd0085e8f9b60fa0a36b68c98eaf6b13aa7eb533b75e5c79219e160df3e3'}
+  - {seq: 9, filename: KR3ep006_009.yaml, hash: 'sha256:b34219bac773b41983eb6b3e46afcbcfe51f975d5a331d837b1a8dced384ca15'}
+  - {seq: 10, filename: KR3ep006_010.yaml, hash: 'sha256:d1e01e3bd83cf24f9d0506da67d69b8231945cf8f6734820d63eefe5271f9fb2'}
+  - {seq: 11, filename: KR3ep006_011.yaml, hash: 'sha256:f9f3ffd08da8790694ca93c461e8933017e36995e8049bfe87ab85312b6cb714'}
+  - {seq: 12, filename: KR3ep006_012.yaml, hash: 'sha256:5db34b33abd1c8ac27b7c2440e60cbda133dd7da355a4f5f523fb5c1a74d4f08'}
+  - {seq: 13, filename: KR3ep006_013.yaml, hash: 'sha256:dde141f46a0d922ff20e9c5d864d73ccd236bc8665a061dc0136a985344fe323'}
+  - {seq: 14, filename: KR3ep006_014.yaml, hash: 'sha256:ceb71ad908aea536065058ecfe7800f58b449681057a3a954c13f73d39eb8017'}
+  - {seq: 15, filename: KR3ep006_015.yaml, hash: 'sha256:eb2c45e6164c365cf260a041bf3ee99ed18691542848d81ecc6a0675536b9b49'}
+  - {seq: 16, filename: KR3ep006_016.yaml, hash: 'sha256:b6ebe68b35aeceb9c745f62faf4729ab7da0ba427b8f4c5429c40f63ddb14395'}
+  - {seq: 17, filename: KR3ep006_017.yaml, hash: 'sha256:99b91f24c75bc39b7a9791a03bd2e0252f7764cc773d39f0452db050cd036b86'}
+  - {seq: 18, filename: KR3ep006_018.yaml, hash: 'sha256:64d10652a409c0b23c40b1c8ff2bed8ed441f2dad0f26a54cec8680cbaec01c2'}
+  - {seq: 19, filename: KR3ep006_019.yaml, hash: 'sha256:84bb715aa9297b1fe512e689e26eff9f00a59ddc8cbd92a86f1261d0614cdfb8'}
+  - {seq: 20, filename: KR3ep006_020.yaml, hash: 'sha256:0a1a28031bab96642dd172fe916fcbafb89d8f8c66d52a9c177d1e0b0f793d8a'}
+  - {seq: 0, filename: KR3ep006_000.yaml, hash: 'sha256:1c215f26142a35c5fa069c100735a077c7b1613cad5e934096fdb18eeba79e37'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep006_000.markers.yaml, hash: 'sha256:553c9f4c68bcc2d4101068a27fe5bd5c5a8397f76d1b61496bc54f941ede7e34'}
+  - {seq: 1, role: markers, filename: assets/KR3ep006_001.markers.yaml, hash: 'sha256:31b0fab5e36a4a532301891b2da1e6c11f15afbdba8b87a04338e6bfb07e465e'}
+  - {seq: 2, role: markers, filename: assets/KR3ep006_002.markers.yaml, hash: 'sha256:5b6554f95c74208fb09ad2454047b3aee8e403c4ae552b0afe73ed3d4cda6740'}
+  - {seq: 3, role: markers, filename: assets/KR3ep006_003.markers.yaml, hash: 'sha256:3c215ea44c63468d79885cf9d18cab5108e480391811811fc8294a9d8ab092dd'}
+  - {seq: 4, role: markers, filename: assets/KR3ep006_004.markers.yaml, hash: 'sha256:c2988f8427a495b23dd971abd5a0e64dd049999bdc8aef336a64381dd451c4b2'}
+  - {seq: 5, role: markers, filename: assets/KR3ep006_005.markers.yaml, hash: 'sha256:28825f3ee34c8c75a0bded68c019c1a88a18c06cdd7ac25121ff1108cce67756'}
+  - {seq: 6, role: markers, filename: assets/KR3ep006_006.markers.yaml, hash: 'sha256:2a8361e9cdf0e793553cb652df2f97c5b212b95d29d31eea963ba68368312523'}
+  - {seq: 7, role: markers, filename: assets/KR3ep006_007.markers.yaml, hash: 'sha256:5a67e776b2115b79aa24eb2ccd100f56df9ae1a86f9a8443516f4e4ba6196efa'}
+  - {seq: 8, role: markers, filename: assets/KR3ep006_008.markers.yaml, hash: 'sha256:8ff9e057ce6f3e312a39a5cad1339c07d9943c6572a93f66a769c395ae19bd17'}
+  - {seq: 9, role: markers, filename: assets/KR3ep006_009.markers.yaml, hash: 'sha256:8afb74ae902a3f364147a8369167117d7efa41ec78986950ee36a160f80fcb3a'}
+  - {seq: 10, role: markers, filename: assets/KR3ep006_010.markers.yaml, hash: 'sha256:83bf5606e0122e297b4759babe0fa7527135d348836a7b902541ed9966097013'}
+  - {seq: 11, role: markers, filename: assets/KR3ep006_011.markers.yaml, hash: 'sha256:40b1959607d68c3e84aa5134cf2e3e54ab995ff2bdc034a5deeb428a3d6954d0'}
+  - {seq: 12, role: markers, filename: assets/KR3ep006_012.markers.yaml, hash: 'sha256:7d33fcd7186eb20ecac64fddef59fab80d3a0c5c424b5d063b8713b3294a8b5b'}
+  - {seq: 13, role: markers, filename: assets/KR3ep006_013.markers.yaml, hash: 'sha256:3c367c6eae1759192acce2504234149a224377ee71f600db04d9da2631e76727'}
+  - {seq: 14, role: markers, filename: assets/KR3ep006_014.markers.yaml, hash: 'sha256:bf86bd9154e297c411154b84a2c2f58ac51716a0e76d5340abcb84c8a137748d'}
+  - {seq: 15, role: markers, filename: assets/KR3ep006_015.markers.yaml, hash: 'sha256:eb213c9ab50408afff99c2f075b1e3fc27ef3c26b8029fdfec558fb88824dd42'}
+  - {seq: 16, role: markers, filename: assets/KR3ep006_016.markers.yaml, hash: 'sha256:054f53a0080a0c8ecaaa0fcf5c6064e9669fda36d7a90d4cf43976dcb7e13535'}
+  - {seq: 17, role: markers, filename: assets/KR3ep006_017.markers.yaml, hash: 'sha256:d31b541eb033c769fc20a30e113486c82b43196d583f263f2aa052ca3a9da2a7'}
+  - {seq: 18, role: markers, filename: assets/KR3ep006_018.markers.yaml, hash: 'sha256:15f3076b9f0b159a8d2441bac742a3279f9ec871caba6d58ee5f92bf6f04d325'}
+  - {seq: 19, role: markers, filename: assets/KR3ep006_019.markers.yaml, hash: 'sha256:f16a5ebbb806804b77c96d9b62bacf8c0b93caa2ad80abe09c14227a8047934c'}
+  - {seq: 20, role: markers, filename: assets/KR3ep006_020.markers.yaml, hash: 'sha256:4e66df5a92245b3c8b7f318b64d45414d60af6bd18c9f342e75dd8fbff252c44'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep006_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 341
+  label: 例言
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep006_jc_000-d3.h1s1
+    span:
+    - body
+    - 341
+    - 2111
+  label: 張聿青先生傳
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep006_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 15225
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep006_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 5114
+  label: 中風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep006_jc_001-d4d3
+    span:
+    - body
+    - 5114
+    - 15225
+  label: 風溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep006_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 11623
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ep006_jc_002-d5d2
+    span:
+    - body
+    - 2
+    - 10585
+  label: 濕溫
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep006_jc_002-d5d3
+    span:
+    - body
+    - 10585
+    - 11623
+  label: 溫疫說補
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep006_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 15540
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep006_jc_003-d6d2
+    span:
+    - body
+    - 2
+    - 7811
+  label: 伏暑
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep006_jc_003-d6d3
+    span:
+    - body
+    - 7811
+    - 9975
+  label: 瘧
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep006_jc_003-d6d4
+    span:
+    - body
+    - 9975
+    - 11718
+  label: 諸寒熱
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep006_jc_003-d6d5
+    span:
+    - body
+    - 11718
+    - 12523
+  label: 霍亂
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep006_jc_003-d6d6
+    span:
+    - body
+    - 12523
+    - 15540
+  label: 丹痧
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ep006_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 9472
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ep006_jc_004-d7d2
+    span:
+    - body
+    - 2
+    - 6419
+  label: 虛損
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ep006_jc_004-d7d3
+    span:
+    - body
+    - 6419
+    - 9472
+  label: 內傷勞倦
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep006_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 12783
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ep006_jc_005-d8d2
+    span:
+    - body
+    - 2
+    - 7029
+  label: 咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep006_jc_005-d8d3
+    span:
+    - body
+    - 7029
+    - 8275
+  label: 肺痿肺癰
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep006_jc_005-d8d4
+    span:
+    - body
+    - 8275
+    - 12783
+  label: 喘
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep006_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 13073
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ep006_jc_006-d9d2
+    span:
+    - body
+    - 2
+    - 8964
+  label: 吐血
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep006_jc_006-d9d3
+    span:
+    - body
+    - 8964
+    - 9425
+  label: 衄血
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep006_jc_006-d9d4
+    span:
+    - body
+    - 9425
+    - 10012
+  label: 蓄血
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep006_jc_006-d9d5
+    span:
+    - body
+    - 10012
+    - 11977
+  label: 便血
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep006_jc_006-d9d6
+    span:
+    - body
+    - 11977
+    - 13073
+  label: 溲血
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep006_jc_007-d10.h1s1
+    span:
+    - body
+    - 0
+    - 12168
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ep006_jc_007-d10d2
+    span:
+    - body
+    - 2
+    - 6149
+  label: 痰飲
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep006_jc_007-d10d3
+    span:
+    - body
+    - 6149
+    - 8635
+  label: 痰濕痰氣
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep006_jc_007-d10d4
+    span:
+    - body
+    - 8635
+    - 12168
+  label: 氣鬱
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep006_jc_008-d11.h1s1
+    span:
+    - body
+    - 0
+    - 17913
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ep006_jc_008-d11d2
+    span:
+    - body
+    - 2
+    - 7550
+  label: 肝火肝陽
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep006_jc_008-d11d3
+    span:
+    - body
+    - 7550
+    - 11463
+  label: 肝風
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep006_jc_008-d11d4
+    span:
+    - body
+    - 11463
+    - 13336
+  label: 眩暈
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep006_jc_008-d11d5
+    span:
+    - body
+    - 13336
+    - 14894
+  label: 痙厥
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep006_jc_008-d11d6
+    span:
+    - body
+    - 14894
+    - 17913
+  label: 痰火
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12.h1s1
+    span:
+    - body
+    - 0
+    - 7730
+  label: 卷九
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12d2
+    span:
+    - body
+    - 2
+    - 2549
+  label: 頭痛
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12d3
+    span:
+    - body
+    - 2549
+    - 4748
+  label: 脘痛
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12d4
+    span:
+    - body
+    - 4748
+    - 5363
+  label: 胸脅痛
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12d5
+    span:
+    - body
+    - 5363
+    - 6461
+  label: 腹痛
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12d6
+    span:
+    - body
+    - 6461
+    - 7468
+  label: 腰痛
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ep006_jc_009-d12d7
+    span:
+    - body
+    - 7468
+    - 7730
+  label: 身痛
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ep006_jc_010-d13.h1s1
+    span:
+    - body
+    - 0
+    - 17770
+  label: 卷十
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ep006_jc_010-d13d2
+    span:
+    - body
+    - 2
+    - 2456
+  label: 嘔吐
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ep006_jc_010-d13d3
+    span:
+    - body
+    - 2456
+    - 4475
+  label: 噎膈
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ep006_jc_010-d13d4
+    span:
+    - body
+    - 4475
+    - 7773
+  label: 泄瀉
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ep006_jc_010-d13d5
+    span:
+    - body
+    - 7773
+    - 16402
+  label: 痢
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ep006_jc_010-d13d6
+    span:
+    - body
+    - 16402
+    - 17770
+  label: 便閉
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ep006_jc_011-d14.h1s1
+    span:
+    - body
+    - 0
+    - 10899
+  label: 卷十一
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3ep006_jc_011-d14d2
+    span:
+    - body
+    - 3
+    - 7111
+  label: 腫脹
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ep006_jc_011-d14d3
+    span:
+    - body
+    - 7111
+    - 8464
+  label: 黃癉
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ep006_jc_011-d14d4
+    span:
+    - body
+    - 8464
+    - 10005
+  label: 痞氣
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ep006_jc_011-d14d5
+    span:
+    - body
+    - 10005
+    - 10899
+  label: 積聚
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ep006_jc_012-d15.h1s1
+    span:
+    - body
+    - 0
+    - 8305
+  label: 卷十二
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3ep006_jc_012-d15d2
+    span:
+    - body
+    - 3
+    - 701
+  label: 痿
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ep006_jc_012-d15d3
+    span:
+    - body
+    - 701
+    - 4906
+  label: 風痹
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ep006_jc_012-d15d4
+    span:
+    - body
+    - 4906
+    - 7602
+  label: 麻木
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ep006_jc_012-d15d5
+    span:
+    - body
+    - 7602
+    - 8305
+  label: 消渴
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16.h1s1
+    span:
+    - body
+    - 0
+    - 12185
+  label: 卷十三
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d2
+    span:
+    - body
+    - 3
+    - 2827
+  label: 遺精
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d3
+    span:
+    - body
+    - 2827
+    - 7173
+  label: 淋濁
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d4
+    span:
+    - body
+    - 7173
+    - 7682
+  label: 癃閉
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d5
+    span:
+    - body
+    - 7682
+    - 7905
+  label: 溲數
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d6
+    span:
+    - body
+    - 7905
+    - 8482
+  label: 陽痿
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d7
+    span:
+    - body
+    - 8482
+    - 10462
+  label: 疝氣
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ep006_jc_013-d16d8
+    span:
+    - body
+    - 10462
+    - 12185
+  label: 痔
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17.h1s1
+    span:
+    - body
+    - 0
+    - 10584
+  label: 卷十四
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17d2
+    span:
+    - body
+    - 3
+    - 1350
+  label: 驚悸
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17d3
+    span:
+    - body
+    - 1350
+    - 6523
+  label: 不寐
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17d4
+    span:
+    - body
+    - 6523
+    - 7846
+  label: 汗
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17d5
+    span:
+    - body
+    - 7846
+    - 8570
+  label: 𩞄雜
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17d6
+    span:
+    - body
+    - 8570
+    - 9531
+  label: 癲癇
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ep006_jc_014-d17d7
+    span:
+    - body
+    - 9531
+    - 10584
+  label: 呃忒
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ep006_jc_015-d18.h1s1
+    span:
+    - body
+    - 0
+    - 7432
+  label: 卷十五
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3ep006_jc_015-d18d2
+    span:
+    - body
+    - 3
+    - 3900
+  label: 咽喉
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ep006_jc_015-d18d3
+    span:
+    - body
+    - 3900
+    - 4882
+  label: 目疾
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ep006_jc_015-d18d4
+    span:
+    - body
+    - 4882
+    - 5618
+  label: 牙痛
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ep006_jc_015-d18d5
+    span:
+    - body
+    - 5618
+    - 6650
+  label: 耳鳴
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ep006_jc_015-d18d6
+    span:
+    - body
+    - 6650
+    - 7432
+  label: 鼻淵
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19.h1s1
+    span:
+    - body
+    - 0
+    - 5747
+  label: 卷十六
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d2
+    span:
+    - body
+    - 3
+    - 1355
+  label: 肩臂背痛
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d3
+    span:
+    - body
+    - 1355
+    - 2079
+  label: 腿膝痛
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d4
+    span:
+    - body
+    - 2079
+    - 2287
+  label: 腳氣
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d5
+    span:
+    - body
+    - 2287
+    - 2511
+  label: 風疹
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d6
+    span:
+    - body
+    - 2511
+    - 2577
+  label: 嵐瘴
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d7
+    span:
+    - body
+    - 2577
+    - 2935
+  label: 蟲
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d8
+    span:
+    - body
+    - 2935
+    - 3097
+  label: 童損
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d9
+    span:
+    - body
+    - 3097
+    - 3168
+  label: 內癰
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d10
+    span:
+    - body
+    - 3168
+    - 4387
+  label: 梅毒
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ep006_jc_016-d19d11
+    span:
+    - body
+    - 4387
+    - 5747
+  label: 瘰癧
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20.h1s1
+    span:
+    - body
+    - 0
+    - 15165
+  label: 卷十七
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20d2
+    span:
+    - body
+    - 3
+    - 5136
+  label: 調經
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20d3
+    span:
+    - body
+    - 5136
+    - 6917
+  label: 帶下
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20d4
+    span:
+    - body
+    - 6917
+    - 8092
+  label: 崩漏
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20d5
+    span:
+    - body
+    - 8092
+    - 9608
+  label: 胎前
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20d6
+    span:
+    - body
+    - 9608
+    - 14433
+  label: 產後
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ep006_jc_017-d20d7
+    span:
+    - body
+    - 14433
+    - 15165
+  label: 乳症
+  type: section
+  level: 2
+- ref:
+    seq: 18
+    marker_id: KR3ep006_jc_018-d21.h1s1
+    span:
+    - body
+    - 0
+    - 10188
+  label: 卷十八
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR3ep006_jc_018-d21d2
+    span:
+    - body
+    - 3
+    - 10188
+  label: 丸方
+  type: section
+  level: 2
+- ref:
+    seq: 19
+    marker_id: KR3ep006_jc_019-d22.h1s1
+    span:
+    - body
+    - 0
+    - 7789
+  label: 卷十九
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR3ep006_jc_019-d22d2
+    span:
+    - body
+    - 3
+    - 7789
+  label: 膏方
+  type: section
+  level: 2
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.h1s1
+    span:
+    - body
+    - 0
+    - 10084
+  label: 卷二十
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23d2
+    span:
+    - body
+    - 3
+    - 5843
+  label: 論著
+  type: section
+  level: 2
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d2
+    span:
+    - body
+    - 5
+    - 729
+  label: 質疑篇
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d3
+    span:
+    - body
+    - 729
+    - 1344
+  label: 左肝右肺說
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d4
+    span:
+    - body
+    - 1344
+    - 2227
+  label: 費若卿都督病源問答
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d5
+    span:
+    - body
+    - 2227
+    - 2853
+  label: 述都督夫人病原
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d6
+    span:
+    - body
+    - 2853
+    - 3858
+  label: 覆夏楫甫二尹示救時要略
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d7
+    span:
+    - body
+    - 3858
+    - 4193
+  label: 陰陽離決精氣乃絕論
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d8
+    span:
+    - body
+    - 4193
+    - 4776
+  label: 人身臟腑布置飲食溲便呼吸說
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d9
+    span:
+    - body
+    - 4776
+    - 5233
+  label: 陽氣發泄民病溫者為溫病夾濕者為濕溫溫熱濕溫何者為分別何者為證據試詳其說
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d2d10
+    span:
+    - body
+    - 5233
+    - 5843
+  label: 其二
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23d3
+    span:
+    - body
+    - 5843
+    - 10084
+  label: 痙論
+  type: section
+  level: 2
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d3d6
+    span:
+    - body
+    - 6363
+    - 6756
+  label: 冬傷於寒春必病溫何以傷於寒者而病又何以冬所傷者而春必病
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d3d7
+    span:
+    - body
+    - 6756
+    - 7146
+  label: 時邪便泄有熱泄有濕陷而泄有氣不化積滯而泄有熱結旁流而泄何以明辨各詳其說
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d3d8
+    span:
+    - body
+    - 7146
+    - 7714
+  label: 吞酸一症河間持論為火景岳持論為寒孰是孰非各詳其說
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d3d9
+    span:
+    - body
+    - 7714
+    - 8335
+  label: 陷胸瀉心二方合論
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d3d10
+    span:
+    - body
+    - 8335
+    - 8827
+  label: 赤白痢腹痛後重在氣在血屬寒屬熱解
+  type: section
+  level: 3
+- ref:
+    seq: 20
+    marker_id: KR3ep006_jc_020-d23.d3d11
+    span:
+    - body
+    - 8827
+    - 10084
+  label: 白喉養陰忌表論
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ep006_jc_000-d24.h1s1
+    span:
+    - body
+    - 0
+    - 846
+  label: 跋
+  type: section
+  level: 1
+hash: sha256:73c705378f685a9eb8154784e3bc94a74e5c9c137139bfcc3ed57b04a0f2f321
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
